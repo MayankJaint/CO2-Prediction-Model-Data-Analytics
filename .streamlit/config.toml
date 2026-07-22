@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00FFAA" # A sleek ambient neon green
+backgroundColor = "#0E1117" # Deep dark background
+secondaryBackgroundColor = "#1E2127" # Slightly lighter for the sidebar
+textColor = "#FAFAFA"
+font = "sans serif"

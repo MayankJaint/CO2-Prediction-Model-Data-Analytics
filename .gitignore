@@ -1,0 +1,43 @@
+# ---------------------------------------------------
+# 1. PYTHON & ENVIRONMENTS
+# ---------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# ---------------------------------------------------
+# 2. MACHINE LEARNING MODELS
+# ---------------------------------------------------
+# GitHub blocks files over 100MB. It is best practice to ignore model binaries.
+
+*.joblib
+*.h5
+
+*.xlsx
+*.parquet
+
+# ---------------------------------------------------
+# 4. LOGS & CACHES
+# ---------------------------------------------------
+logs/
+*.log
+.pytest_cache/
+
+# ---------------------------------------------------
+# 5. STREAMLIT SPECIFIC
+# ---------------------------------------------------
+# Never upload your API keys or passwords to GitHub!
+.streamlit/secrets.toml
+
+
+# ---------------------------------------------------
+# 7. OS GENERATED FILES
+# ---------------------------------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
