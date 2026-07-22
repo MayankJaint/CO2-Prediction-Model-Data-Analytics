@@ -1,5 +1,8 @@
 # 🚛💨 AI CO2 Emissions Predictor
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://co2-predictor-mayank.streamlit.app/)
+
+A modular Streamlit web application that performs exploratory data analysis (EDA) and predicts vehicle CO2 emissions based on engine size, fuel type, and vehicle class.
 A modular Streamlit web application that performs exploratory data analysis (EDA) and predicts vehicle CO2 emissions based on engine size, fuel type, and vehicle class. 
 
 ## 🌟 Features
